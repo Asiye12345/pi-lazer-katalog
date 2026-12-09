@@ -1,0 +1,3740 @@
+[
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-57X-000XX",
+      "parent_sku": "",
+      "item_type": "MAIN_OR_STANDALONE",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "",
+      "tech_param_value_raw": "",
+      "tech_param_value_std": "",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 9.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-57X-000XX",
+      "parent_sku": "",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec HP Dışı Konik Nozul - Avrupa Üretim",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {}
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - European Production",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {}
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Europäische Fertigung",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {}
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Европейское производство",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {}
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-57X-000XX/FE",
+      "parent_sku": "",
+      "item_type": "MAIN_OR_STANDALONE",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "",
+      "tech_param_value_raw": "",
+      "tech_param_value_std": "",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-57X-000XX/FE",
+      "parent_sku": "",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec HP Dışı Konik Nozul - Uzak Doğu Üretim",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {}
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Far East Production",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {}
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Fertigung Fernost",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {}
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Производство Дальний Восток",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {}
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-673-00008",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "0,8 mm",
+      "tech_param_value_std": "0.8 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-673-00008",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø0.8mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "0.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 0.8 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "0.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 0.8 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "0.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 0.8 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "0.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-673-00008 /FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "0,8 mm",
+      "tech_param_value_std": "0.8 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-673-00008 /FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø0.8mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "0.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 0.8 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "0.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 0.8 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "0.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 0.8 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "0.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-571-00010",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,0 mm",
+      "tech_param_value_std": "1 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-571-00010",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-571-00010/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,0 mm",
+      "tech_param_value_std": "1 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-571-00010/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-572-00012",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,2 mm",
+      "tech_param_value_std": "1.2 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-572-00012",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.2mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.2 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.2 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.2 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-572-00012/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,2 mm",
+      "tech_param_value_std": "1.2 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-572-00012/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.2mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.2 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.2 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.2 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-572-00012-1.4",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,4 mm",
+      "tech_param_value_std": "1.4 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-572-00012-1.4",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.4mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.4 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.4 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.4 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.4 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.4 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.4 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.4 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-572-00012-1.4/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,4 mm",
+      "tech_param_value_std": "1.4 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-572-00012-1.4/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.4mm / FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.4 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.4 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.4 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.4 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.4 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.4 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.4 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-573-00015",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,5 mm",
+      "tech_param_value_std": "1.5 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-573-00015",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.5mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-573-00015/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,5 mm",
+      "tech_param_value_std": "1.5 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-573-00015/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.5mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-574-00018",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,8mm",
+      "tech_param_value_std": "1.8 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-574-00018",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.8mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.8 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.8 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.8 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-574-00018/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,8mm",
+      "tech_param_value_std": "1.8 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-574-00018/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø1.8mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 1.8 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 1.8 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 1.8 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-575-00020",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,00 mm",
+      "tech_param_value_std": "2 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-575-00020",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-575-00020/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,00 mm",
+      "tech_param_value_std": "2 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-575-00020/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-575-00023",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,3 mm",
+      "tech_param_value_std": "2.3 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-575-00023",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.3mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2.3 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2.3 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2.3 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-575-00023/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,3 mm",
+      "tech_param_value_std": "2.3 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-575-00023/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.3mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2.3 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2.3 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2.3 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-576-00025",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,5 mm",
+      "tech_param_value_std": "2.5 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-576-00025",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.5mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2.5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2.5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2.5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-576-00025/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,5 mm",
+      "tech_param_value_std": "2.5 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-576-00025/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.5mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2.5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2.5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2.5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-576-00025-2.75",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,75 mm",
+      "tech_param_value_std": "2.75 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-576-00025-2.75",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.75mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.75 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2.75 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.75 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2.75 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.75 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2.75 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.75 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-576-00025-2.75/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,75 mm",
+      "tech_param_value_std": "2.75 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-576-00025-2.75/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø2.75mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.75 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 2.75 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.75 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 2.75 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.75 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 2.75 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.75 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-577-00030",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,00 mm",
+      "tech_param_value_std": "3 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-577-00030",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø3.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 3 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 3 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 3 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-577-00030/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,00 mm",
+      "tech_param_value_std": "3 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-577-00030/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø3.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 3 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 3 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 3 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-577-00030-3.2",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,2 mm",
+      "tech_param_value_std": "3.2 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-577-00030-3.2",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø3.2mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3.2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 3.2 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3.2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 3.2 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3.2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 3.2 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3.2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-577-00030-3.2/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,2 mm",
+      "tech_param_value_std": "3.2 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-577-00030-3.2/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø3.2mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3.2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 3.2 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3.2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 3.2 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3.2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 3.2 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3.2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-577-00030-3.5",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,5 mm",
+      "tech_param_value_std": "3.5 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-577-00030-3.5",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø3.5mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 3.5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 3.5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 3.5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-577-00030-3.5/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,5 mm",
+      "tech_param_value_std": "3.5 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-577-00030-3.5/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø3.5mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 3.5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 3.5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 3.5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-578-00040",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "4,00 mm",
+      "tech_param_value_std": "4 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-578-00040",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø4.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "4 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 4 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "4 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 4 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "4 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 4 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "4 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-578-00040/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "4,00 mm",
+      "tech_param_value_std": "4 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-578-00040/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø4.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "4 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 4 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "4 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 4 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "4 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 4 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "4 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-578-00040-4.5",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "4,5 mm",
+      "tech_param_value_std": "4.5 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-578-00040-4.5",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø4.5mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "4.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 4.5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "4.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 4.5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "4.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 4.5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "4.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-578-00040-4.5/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "4,5 mm",
+      "tech_param_value_std": "4.5 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-578-00040-4.5/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø4.5mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "4.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 4.5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "4.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 4.5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "4.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 4.5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "4.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-579-00050",
+      "parent_sku": "314-P0591-57X-000XX",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "5,00 mm",
+      "tech_param_value_std": "5 mm",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-579-00050",
+      "parent_sku": "314-P0591-57X-000XX",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø5.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-579-00050/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "5,00 mm",
+      "tech_param_value_std": "5 mm",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-579-00050/FE",
+      "parent_sku": "314-P0591-57X-000XX/FE",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Dışı Konik Nozul - Ø5.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Ø 5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Ø 5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Ø 5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-569-000XX/Cr",
+      "parent_sku": "",
+      "item_type": "MAIN_OR_STANDALONE",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "",
+      "tech_param_value_raw": "",
+      "tech_param_value_std": "",
+      "buying_price": 3.2,
+      "sale_price_1": 3.5,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 9.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-569-000XX/Cr",
+      "parent_sku": "",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec HP Dışı Konik Nozul - Avrupa Üretim",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {}
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - European Production",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {}
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Europäische Fertigung",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {}
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Европейское производство",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {}
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-569-000XX/Cr/FE",
+      "parent_sku": "",
+      "item_type": "MAIN_OR_STANDALONE",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" DIŞI KONİK NOZUL",
+      "tech_param_name_tr": "",
+      "tech_param_value_raw": "",
+      "tech_param_value_std": "",
+      "buying_price": 1.89,
+      "sale_price_1": 1.99,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-569-000XX/Cr/FE",
+      "parent_sku": "",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec HP Dışı Konik Nozul - Uzak Doğu Üretim",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Dışı Konik Nozul",
+          "technical_parameters": {}
+        },
+        "en": {
+          "label": "Precitec Outer Conical Nozzle DE HP 1.5\" - Far East Production",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Outer Conical Nozzle",
+          "technical_parameters": {}
+        },
+        "de": {
+          "label": "Precitec Außenkonusdüse DE HP 1.5\" - Fertigung Fernost",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Außenkonusdüse",
+          "technical_parameters": {}
+        },
+        "ru": {
+          "label": "Precitec Внешнее коническое сопло DE HP 1.5\" - Производство Дальний Восток",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Внешнее коническое сопло",
+          "technical_parameters": {}
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-569-00008/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "0,8mm",
+      "tech_param_value_std": "0.8 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-569-00008/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø0.8mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "0.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 0.8 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "0.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 0.8 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "0.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 0.8 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "0.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-569-00008/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "0,8mm",
+      "tech_param_value_std": "0.8 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-569-00008/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø0.8mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "0.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 0.8 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "0.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 0.8 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "0.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 0.8 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "0.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-561-00010/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,0mm",
+      "tech_param_value_std": "1 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-561-00010/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-561-00010/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,0mm",
+      "tech_param_value_std": "1 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-561-00010/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-562-00012/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,2mm",
+      "tech_param_value_std": "1.2 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-562-00012/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.2mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.2 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.2 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.2 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-562-00012/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,2mm",
+      "tech_param_value_std": "1.2 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-562-00012/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.2mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.2 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.2 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.2 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-563-00015/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,5mm",
+      "tech_param_value_std": "1.5 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-563-00015/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.5mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-563-00015/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,5mm",
+      "tech_param_value_std": "1.5 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-563-00015/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.5mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-563-00015/1.7/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,7mm",
+      "tech_param_value_std": "1.7 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-563-00015/1.7/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.7mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.7 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.7 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.7 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.7 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.7 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.7 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.7 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-563-00015/1.7/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,7mm",
+      "tech_param_value_std": "1.7 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-563-00015/1.7/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.7mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.7 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.7 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.7 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.7 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.7 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.7 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.7 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-564-00018/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,8mm",
+      "tech_param_value_std": "1.8 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-564-00018/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.8mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.8 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.8 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.8 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-564-00018/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "1,8mm",
+      "tech_param_value_std": "1.8 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-564-00018/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø1.8mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "1.8 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 1.8 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "1.8 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 1.8 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "1.8 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 1.8 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "1.8 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-565-00020/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,0mm",
+      "tech_param_value_std": "2 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-565-00020/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-565-00020/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,0mm",
+      "tech_param_value_std": "2 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-565-00020/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-565-00023/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,3mm",
+      "tech_param_value_std": "2.3 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-565-00023/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.3mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2.3 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2.3 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2.3 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-565-00023/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,3mm",
+      "tech_param_value_std": "2.3 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-565-00023/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.3mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2.3 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2.3 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2.3 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-566-00025/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,5mm",
+      "tech_param_value_std": "2.5 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-566-00025/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.5mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2.5 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2.5 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2.5 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-566-00025/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,5mm",
+      "tech_param_value_std": "2.5 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-566-00025/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.5mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.5 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2.5 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.5 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2.5 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.5 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2.5 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.5 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-566-00027/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,7mm",
+      "tech_param_value_std": "2.7 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-566-00027/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.7mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.7 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2.7 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.7 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2.7 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.7 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2.7 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.7 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-566-00027/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "2,7mm",
+      "tech_param_value_std": "2.7 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-566-00027/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø2.7mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "2.7 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 2.7 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "2.7 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 2.7 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "2.7 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 2.7 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "2.7 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-566-00030/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "Avrupa Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,0mm",
+      "tech_param_value_std": "3 mm",
+      "buying_price": 4.0,
+      "sale_price_1": 5.0,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": 10.0,
+      "stock_type": "Adet",
+      "barcode": "",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-566-00030/Cr",
+      "parent_sku": "314-P0591-56X-000XX/Cr",
+      "sync_status": "READY_FOR_ERP_ECOMMERCE",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø3.0mm",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "Avrupa Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 3 mm",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "European Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 3 mm",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Europäische Fertigung",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 3 mm",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Европейское производство",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3 mm"
+          }
+        }
+      }
+    }
+  },
+  {
+    "erp_ecommerce": {
+      "sku": "314-P0591-566-00030/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "item_type": "VARIANT",
+      "brand": "PRECITEC",
+      "main_category_tr": "HAVA KANALSIZ (SINGLE)",
+      "category_tr": "UzakDoğu Üretim",
+      "sub_category_tr": "DE HP 1.5\" KROM KAPLI DIŞI UÇ KONİK NOZUL",
+      "tech_param_name_tr": "ÇIKIŞ ÇAPI",
+      "tech_param_value_raw": "3,0mm",
+      "tech_param_value_std": "3 mm",
+      "buying_price": NaN,
+      "sale_price_1": NaN,
+      "currency": "EURO",
+      "tax_rate": 18,
+      "stock_amount": NaN,
+      "stock_type": "",
+      "barcode": "",
+      "sync_status": "NEEDS_COMPLETION"
+    },
+    "emea_i18n": {
+      "sku": "314-P0591-566-00030/Cr/FE",
+      "parent_sku": "314-P0591-56X-000XX/Cr/FE",
+      "sync_status": "NEEDS_COMPLETION",
+      "languages": {
+        "tr": {
+          "label": "Precitec Alt. DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul - Ø3.0mm /FE",
+          "main_category": "Hava Kanalsız (Single)",
+          "category": "UzakDoğu Üretim",
+          "sub_category": "DE HP 1.5\" Krom Kaplı Dışı Uç Konik Nozul",
+          "technical_parameters": {
+            "Çıkış Çapı": "3 mm"
+          }
+        },
+        "en": {
+          "label": "Precitec Chrome-Plated Outer Tip Conical Nozzle DE HP 1.5\" - Ø 3 mm | /FE",
+          "main_category": "Non-Air-Channel (Single)",
+          "category": "Far East Production",
+          "sub_category": "DE HP 1.5\" Chrome-Plated Outer Tip Conical Nozzle",
+          "technical_parameters": {
+            "Outlet Diameter": "3 mm"
+          }
+        },
+        "de": {
+          "label": "Precitec Verchromte Außenkonusspitzendüse DE HP 1.5\" - Ø 3 mm | /FE",
+          "main_category": "Ohne Luftkanal (Single)",
+          "category": "Fertigung Fernost",
+          "sub_category": "DE HP 1.5\" Verchromte Außenkonusspitzendüse",
+          "technical_parameters": {
+            "Austrittsdurchmesser": "3 mm"
+          }
+        },
+        "ru": {
+          "label": "Precitec Хромированное внешнее коническое сопло DE HP 1.5\" - Ø 3 mm | /FE",
+          "main_category": "Без воздушного канала (Single)",
+          "category": "Производство Дальний Восток",
+          "sub_category": "DE HP 1.5\" Хромированное внешнее коническое сопло",
+          "technical_parameters": {
+            "Диаметр выходного отверстия": "3 mm"
+          }
+        }
+      }
+    }
+  }
+]
